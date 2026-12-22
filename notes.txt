@@ -1,1 +1,2 @@
 Ma première leçon Git.
+Les 3 zones : dossier de travail, préparation, historique.
