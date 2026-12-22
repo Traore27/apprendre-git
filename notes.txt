@@ -1,2 +1,3 @@
 Ma première leçon Git.
 Les 3 zones : dossier de travail, préparation, historique.
+Commandes de base : status, add, commit, log, diff, push, pull.
